@@ -1,4 +1,4 @@
-# Hi, I'm MeedAli
+# Hi, I'm Mohamed Ali
 
 **Business Computing | Desktop applications and automation**
 
